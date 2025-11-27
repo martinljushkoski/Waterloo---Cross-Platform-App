@@ -1,0 +1,319 @@
+body {
+  background-image: url('./images/BG2.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* Add a transparent overlay */
+  background-color: rgba(0, 0, 0, 0.7); /* Adjust transparency level */
+  background-blend-mode: overlay; /* Combines image and color */
+}
+
+.App {
+  text-align: center;
+  max-width: 728px;
+  margin: 0 auto;
+  border-radius: 15px;
+}
+
+.App header {
+  background-color: rgba(0, 0, 0, 0.7); /* rgba for a black color with 70% opacity */
+  height: 10vh;
+  min-height: 50px;
+  color: white;
+  position: fixed;
+  width: 100%;
+  max-width: 728px;
+  top: 0;
+  display: flex;
+  align-items: center; /* Ensures vertical centering */
+  justify-content: space-between; /* Keeps space between the elements */
+  z-index: 99;
+  padding: 10px;
+  box-sizing: border-box;
+  border-radius: 15px;
+}
+
+.App header h1 {
+  font-size: 2rem; /* Adjust font size */
+  margin: 0; /* Remove any default margin */
+  text-align: center; /* Centers text horizontally */
+}
+
+.App section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #282535, #1a1a1d);
+  background-image: url('./images/bg1.jpg');
+  border-radius: 15px;
+}
+
+main {
+  padding: 10px;
+  height: 80vh;
+  margin: 10vh 0 10vh;
+  overflow-y: scroll;
+  display: flex;
+  flex-direction: column;
+  border-radius: 15px;
+}
+
+main::-webkit-scrollbar {
+  width: 0.25rem;
+  border-radius: 15px;
+}
+
+main::-webkit-scrollbar-track {
+  background: #1e1e24;
+  border-radius: 15px;
+}
+
+main::-webkit-scrollbar-thumb {
+  background: #6649b8;
+  border-radius: 15px;
+}
+
+form {
+  height: 10vh;
+  position: fixed;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  width: 100%;
+  max-width: 728px;
+  display: flex;
+  font-size: 1.5rem;
+  border-radius: 15px;
+  backdrop-filter: blur(5px);
+  padding: 10px; /* Add padding */
+  gap: 10px; /* Add spacing between input and button */
+  box-sizing: border-box; /* to keep the shape */
+  align-items: center; /* Vertically align items */
+}
+
+form button {
+  width: 12%;
+  background-color: rgb(56, 56, 143);
+  border-radius: 15px;
+  display: flex; /* Enable Flexbox */
+  justify-content: center; /* Centers text horizontally */
+  align-items: center; /* Centers text vertically */
+  padding: 10px; /* Adjust padding as needed */
+  font-size: 1.2rem; /* Font size */
+  color: white; /* Text color */
+  border: none; /* Remove default border */
+  cursor: pointer; /* Add pointer cursor */
+}
+
+input {
+  flex: 1; /* Make input take available space */
+  line-height: 1.5;
+  font-size: 1.2rem;
+  padding: 10px 15px;
+  background: #3a3a3a;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  outline: none;
+  transition: box-shadow 0.3s ease;
+}
+
+input:focus {
+  border-radius: 45px;
+  background-color: white;
+  color: black;
+}
+
+input:hover {
+  color: black;
+  border-radius: 35px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+  background-color: white;
+}
+
+button {
+  background-color: #282c34;
+  border: none;
+  color: white;
+  padding: 10px 22px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+  font-size: 1.25rem;
+  border-radius: 15px;
+  transition: background-color 0.3s ease, border-radius 0.3s ease;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  border-radius: 15px;
+}
+
+button:hover {
+  background-color: rgb(255, 255, 255);
+  color: black;
+  border-radius: 35px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.sign-in {
+  color: #282c34;
+  background: white;
+  max-width: 200px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  text-align: center;
+  font-size: 1rem;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.sign-in:hover {
+  background-color: #e5e5e5;
+}
+
+ul,
+li {
+  text-align: left;
+  list-style: none;
+  border-radius: 15px;
+}
+
+p {
+  max-width: 500px;
+  margin-bottom: 12px;
+  line-height: 24px;
+  padding: 10px 20px;
+  border-radius: 25px;
+  position: relative;
+  color: white;
+  text-align: center;
+}
+
+.message {
+  display: flex;
+  align-items: center;
+  border-radius: 15px;
+}
+
+.sent {
+  flex-direction: row-reverse;
+}
+
+.sent p {
+  color: white;
+  background: #0b93f6;
+  align-self: flex-end;
+  border-radius: 25px;
+}
+
+.received p {
+  background: #e5e5ea;
+  color: black;
+  border-radius: 25px;
+}
+
+img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin: 2px 5px;
+}
+
+.google-sign-in {
+  width: 350px; /* Adjust width as needed */
+  padding: 8px 12px; /* Smaller padding for less height/width */
+  font-size: 1rem; /* Optional: Adjust font size */
+  text-align: center;
+  margin: 10px auto; /* Center horizontally if block element */
+  display: block; /* Ensures margin auto works */
+}
+
+.google-sign-in:hover {
+  background-color: #e5e5e5; /* Optional hover effect */
+}
+
+.sign-in-bar {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 10vh;
+  background: black;
+  border-radius: 15px 15px 0 0;
+}
+
+.sign-in-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  /*background: linear-gradient(to bottom, #282535, #1a1a1d); /* Gradient background */
+  color: white;
+  text-align: center;
+}
+
+.google-sign-in {
+  padding: 12px 24px;
+  font-size: 1.2rem;
+  background-color: white;
+  color: #282c34;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Add shadow */
+}
+
+.google-sign-in:hover {
+  transform: scale(1.1); /* Slight zoom on hover */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+.app-logo {
+  width: 150px;
+  height: 150px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #e0e0e0;
+}
+
+.google-sign-in {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.header-hidden {
+  display: none;
+}
+
+.header-visible {
+  display: flex;
+  /* Add any other styles you need here */
+}
